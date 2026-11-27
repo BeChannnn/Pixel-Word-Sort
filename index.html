@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Pixel Word Sort – Học từ vựng & thì tiếng Anh A1→C2</title>
+  <meta name="description" content="Game pixel kéo thả phân loại từ vựng tiếng Anh theo trình độ A1–C2 và luyện thì với Tense Quest.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Pixelify+Sans:wght@500;700&family=Nunito:wght@600;800;900&display=swap&subset=vietnamese" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Nút âm thanh / giọng đọc góc phải -->
+  <div id="topbar">
+    <button class="icon-btn" id="btnSound" title="Bật/tắt âm thanh">🔊</button>
+    <button class="icon-btn" id="btnVoice" title="Bật/tắt đọc từ">🗣</button>
+  </div>
+
+  <!-- Màn hình hiện tại được vẽ vào đây (xem js/app.js) -->
+  <main id="screen" class="screen"></main>
+
+  <!-- Tooltip nghĩa tiếng Việt -->
+  <div id="tip"></div>
+
+  <!-- Canvas hiệu ứng hạt (VFX) -->
+  <canvas id="fx"></canvas>
+
+  <script src="js/data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/fx.js"></script>
+  <script src="js/tense-data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/tense.js"></script>
+  <script src="js/meta.js"></script>
+  <script src="js/puzzles.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
